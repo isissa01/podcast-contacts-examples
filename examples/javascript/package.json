@@ -1,0 +1,18 @@
+{
+    "name": "podcast-contacts-examples",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Node.js examples for the Podcast Email & Contact Finder Apify actor (podcast business inboxes for guest booking and sponsorships).",
+    "type": "module",
+    "license": "MIT",
+    "engines": {
+        "node": ">=20"
+    },
+    "scripts": {
+        "run": "node run.mjs",
+        "shortlist": "node guest-booking-shortlist.mjs"
+    },
+    "dependencies": {
+        "apify-client": "^3.0.0"
+    }
+}
